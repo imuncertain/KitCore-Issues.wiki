@@ -7,7 +7,7 @@ We also have other custom plugins handling the Economy (Reputation) and another,
 It is a high quality plugin that has had extensive testing even before it came to Tea-MC, now it has received even more testing through the Open Beta that we've held.
 
 We would like to bring some unique and amazing experiences to Kit-PVP in due time, we also hope to bring more kits and ideas to life throughout the Beta stage. We don't anticipate an official launch for at the least a good few months from the time of writing as there are lots of things we want to implement before/for the release; one of these features being a part of the Teams plugin that we are developing, once you have established your team as "Wealthy" or "Strong" enough you will be able to purchase land using "Team Reputation" for example:
-There would be different "Turfs(trf)/Team Areas(ta)" around the map highlighted by a block on the ground level surrounding the perimeter of the "Trf/TA". For a real life example, please see the Diamond section on the Beta map.![](http://prntscr.com/rahuqv)
+There would be different "Turfs(trf)/Team Areas(ta)" around the map highlighted by a block on the ground level surrounding the perimeter of the "Trf/TA". For a real life example, please see the Diamond section on the Beta map.![](https://i.gyazo.com/667e343de397760749cf7e569b405147.png)
 
 Green Markings indicate the location you need to go to, to be able to "claim the turf"
 
