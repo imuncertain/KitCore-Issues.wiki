@@ -7,7 +7,11 @@ We also have other custom plugins handling the Economy (Reputation) and another,
 It is a high quality plugin that has had extensive testing even before it came to Tea-MC, now it has received even more testing through the Open Beta that we've held.
 
 We would like to bring some unique and amazing experiences to Kit-PVP in due time, we also hope to bring more kits and ideas to life throughout the Beta stage. We don't anticipate an official launch for at the least a good few months from the time of writing as there are lots of things we want to implement before/for the release; one of these features being a part of the Teams plugin that we are developing, once you have established your team as "Wealthy" or "Strong" enough you will be able to purchase land using "Team Reputation" for example:
-There would be different "Turfs(trf)/Team Areas(ta)" around the map highlighted by a block on the ground level surrounding the perimeter of the "Trf/TA". For a real life example, please see the Diamond section on the Beta map.<<<Insert Picture>>>
+There would be different "Turfs(trf)/Team Areas(ta)" around the map highlighted by a block on the ground level surrounding the perimeter of the "Trf/TA". For a real life example, please see the Diamond section on the Beta map.![](http://prntscr.com/rahuqv)
+
+Green Markings indicate the location you need to go to, to be able to "claim the turf"
+
+Red Markings indicate the perimeter.
 
 Depending on location, trf perks and other factors no yet ready for discussion will vary the price going back to Beta discussions and ideas, the current selection pictured above would cost approx:
 * 30,000 "T-Reputation" Non-Refundable Deposit
@@ -27,7 +31,7 @@ Lots of time, effort and brainstorming has gone into the overall creation of the
 
 ## Issues
 
-If you experience any issues on Kit-PVP they can be posted >here<
+If you experience any issues on Kit-PVP they can be posted [Here](https://github.com/imuncertain/KitCore-Issues/issues)
 
 It was initially set up for KitCore specific issues however, I will take any issues on board and work to fix them, I suppose it makes it easier having everything in one place? Everything regarding Kit-PVP at the least anyways...
 
