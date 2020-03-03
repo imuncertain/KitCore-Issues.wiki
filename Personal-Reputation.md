@@ -1,4 +1,4 @@
-# Team Reputation Information
+# Reputation Information
 
 Here on Tea-MC we are using a custom KitPVP plugin which has allowed us to bring another idea to reality, you can find out more about KitCore here
 
